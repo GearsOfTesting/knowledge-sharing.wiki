@@ -7,6 +7,7 @@
 | It | is applied by | comes from | authored by | and proven by |
 | -- | ------------- | ---------- | ----------- | ------------- |
 | Acceptance Test-Driven Development | BDD | n/a | | |
+| Arrange-Act-Assert (3-As) | TDD | TDD | | |
 | Baby steps | TDD | TDD | | |
 | Behavior-Driven Development | n/a | n/a | Dan North | |
 | Behavior over testing | BDD | BDD | | |
