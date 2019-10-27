@@ -25,7 +25,7 @@
 | Setup-Execute-Verify | TDD | TDD | | |
 | Should sentence | TDD | BDD | | |
 | Specification as an ubiquitous language | BDD | DDD | | |
-| Test && Commit \|\| Revert | n/a | n/a | Kent Beck | |
+| Test && Commit \|\| Revert (TCR) | n/a | n/a | Kent Beck | |
 | Test-Driven Development | n/a | n/a | Kent Beck | |
 | Three Amigos | ATDD, BDD | BDD | | |
 | Transformation Priority Premise | TDD | TDD | Robert C. Martin | |
